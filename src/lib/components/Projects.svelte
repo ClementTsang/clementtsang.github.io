@@ -16,7 +16,7 @@
 		name: 'Polify',
 		description: 'Low-poly image generator library with WebAssembly support and website. Written with Rust.',
 		sourceUrl: 'https://github.com/ClementTsang/polify',
-		projectUrl: 'https://clementtsang.github.io/polify/'
+		projectUrl: 'https://polify.cjhtsang.ca/'
 	};
 
 	const RUSTCC: ProjectInfo = {
