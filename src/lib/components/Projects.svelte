@@ -36,7 +36,7 @@
 		description:
 			'A static WASM website to convert between IPA and English words using a statically hosted SQLite database. Written with Rust and JavaScript.',
 		sourceUrl: 'https://github.com/ClementTsang/opal',
-		projectUrl: 'https://clementtsang.github.io/opal/'
+		projectUrl: 'https://opal.cjhtsang.ca/'
 	};
 
 	const TRANSCRIPTER: ProjectInfo = {

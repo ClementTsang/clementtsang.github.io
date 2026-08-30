@@ -1,6 +1,6 @@
 <div class="body">
 	<p>
-		<a href="https://codeberg.org/ClementTsang/clementtsang.github.io" target="_blank" rel="noreferrer"
+		<a href="https://codeberg.org/ClementTsang/personal-website" target="_blank" rel="noreferrer"
 			>Made by Clement Tsang with ❤️ in 🇨🇦</a
 		>
 	</p>
